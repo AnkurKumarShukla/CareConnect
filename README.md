@@ -76,6 +76,8 @@ https://github.com/user-attachments/assets/b0a5eb18-447d-41ae-99b7-5f74348c4341
    streamlit run app.py
    ```
 
+GET /health returns 200 with {"status": "ok"} and is served by backend/health.py on the PORT env var (default 8080).
+
 ---
 
 ### 📌 CareConnect: Transforming healthcare with AI-powered data processing for faster, more accurate medical insights.
